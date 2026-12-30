@@ -1,0 +1,17 @@
+{
+	"name": "ls_AzSql",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "dd03sqlserver.database.windows.net",
+			"database": "dbo",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "ddade03",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQEIxMzM0QUQ3LUYzNTEtNDgzNS05QTk4LTRDRDZEMUVCOUYzN182NTFiYzhiMy0xZGUxLTRiNDMtYjYyMi1lNjQ2NmYxNjA4YjgiDQp9"
+		}
+	}
+}

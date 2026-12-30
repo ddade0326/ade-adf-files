@@ -1,0 +1,21 @@
+{
+	"name": "ls_shirsqlserver",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "localhost\\MSSQLSERVER01",
+			"database": "v_cube_practise",
+			"encrypt": "mandatory",
+			"trustServerCertificate": true,
+			"authenticationType": "Windows",
+			"userName": ".\\ADMIN",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI5NGQ3M2Q1Mi00ZGY3LTQ0ZTktYWZkMC1jMjkxZjYxOWMwYTEiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "shir-sqlserver",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

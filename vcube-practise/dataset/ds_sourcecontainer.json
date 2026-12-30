@@ -1,0 +1,33 @@
+{
+	"name": "ds_sourcecontainer",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_dl03",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "images.jpg",
+				"fileSystem": "dlsourcecontainer"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "����\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000��\u0000�\u0000\t\u0006\u0007\u0013\u0013\u0012\u0015\u0012\u0012\u0012\u0015\u0016\u0015\u0017\u0018\u0017\u0017\u0018\u0017\u0015\u0018\u0015\u0016\u0017\u0017\u0018\u0018\u0015\u0017\u0017\u0015\u0015\u0016\u0016\u0018\u001d( \u0018\u001a%\u001d\u0015\u0017!1\"%)+...\u0017\u001f383",
+				"type": "String"
+			},
+			{
+				"name": "7(-.+\u0001",
+				"type": "String"
+			}
+		]
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

@@ -1,0 +1,61 @@
+{
+	"name": "dftxt",
+	"properties": {
+		"type": "MappingDataFlow",
+		"typeProperties": {
+			"sources": [
+				{
+					"dataset": {
+						"referenceName": "ds_s3",
+						"type": "DatasetReference"
+					},
+					"name": "sources3txt"
+				}
+			],
+			"sinks": [
+				{
+					"dataset": {
+						"referenceName": "ds_transsink",
+						"type": "DatasetReference"
+					},
+					"name": "sinks3txt"
+				}
+			],
+			"transformations": [
+				{
+					"name": "pivottxts3"
+				}
+			],
+			"scriptLines": [
+				"source(output(",
+				"          ID as integer,",
+				"          Product as string,",
+				"          Sales as integer",
+				"     ),",
+				"     allowSchemaDrift: true,",
+				"     validateSchema: false,",
+				"     ignoreNoFilesFound: false,",
+				"     partitionBy('hash', 1)) ~> sources3txt",
+				"sources3txt pivot(groupBy(ID),",
+				"     pivotBy(Product),",
+				"     sumOfsales = sum(toInteger(Sales)),",
+				"     columnNaming: '$N$V',",
+				"     lateral: true,",
+				"     partitionBy('hash', 1)) ~> pivottxts3",
+				"pivottxts3 sink(allowSchemaDrift: true,",
+				"     validateSchema: false,",
+				"     input(",
+				"          ID as string,",
+				"          sumOfsalesMobile as string,",
+				"          sumOfsalesRefrigerator as string,",
+				"          {sumOfsalesWashing machine} as string",
+				"     ),",
+				"     umask: 0022,",
+				"     preCommands: [],",
+				"     postCommands: [],",
+				"     skipDuplicateMapInputs: true,",
+				"     skipDuplicateMapOutputs: true) ~> sinks3txt"
+			]
+		}
+	}
+}

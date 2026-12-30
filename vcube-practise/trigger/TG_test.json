@@ -1,0 +1,24 @@
+{
+	"name": "TG_test",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Stopped",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "5_pl_projReady",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "BlobEventsTrigger",
+		"typeProperties": {
+			"blobPathBeginsWith": "/dlsourcecontainer/blobs/",
+			"ignoreEmptyBlobs": true,
+			"scope": "/subscriptions/382427a0-4148-46d4-bc1d-79643bd31403/resourceGroups/dd-prac/providers/Microsoft.Storage/storageAccounts/datalake03",
+			"events": [
+				"Microsoft.Storage.BlobCreated"
+			]
+		}
+	}
+}

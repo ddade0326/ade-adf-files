@@ -1,0 +1,16 @@
+{
+	"name": "dddatafactory01",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "a752c959-d647-4697-9d78-912950c44c0f",
+		"tenantId": "1faa6765-bed0-425e-b4a0-1c33916c23f0"
+	}
+}

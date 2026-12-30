@@ -1,0 +1,6 @@
+{
+	"name": "shir-sqlserver",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}

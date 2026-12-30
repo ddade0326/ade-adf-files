@@ -1,0 +1,24 @@
+{
+	"name": "t_schdl258pm",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Stopped",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "5_pl_projReady",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Minute",
+				"interval": 15,
+				"startTime": "2026-12-15T09:58:00",
+				"timeZone": "India Standard Time"
+			}
+		}
+	}
+}
